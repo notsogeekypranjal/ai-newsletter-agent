@@ -61,9 +61,8 @@ python run.py
 
 `NEWSLETTER_PROVIDER` is empty by default, which means "use Gemini if there is a
 key, mock otherwise". The key is read from `.env`, which is gitignored; only
-`.env.example` is committed. A free key comes from
-<https://aistudio.google.com/app/apikey>. The default model is
-`gemini-2.5-flash` and `GEMINI_MODEL` changes it.
+`.env.example` is committed. The default model is
+`gemini-3.1-flash` and `GEMINI_MODEL` changes it.
 
 ## What one run does
 
