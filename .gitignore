@@ -1,0 +1,22 @@
+# Secrets. The only env file that is committed is .env.example.
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Generated newsletters. `samples/` holds the committed example instead.
+output/*
+!output/.gitkeep
+
+# OS noise
+.DS_Store
+*.log
